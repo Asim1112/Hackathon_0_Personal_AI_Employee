@@ -1,19 +1,19 @@
 ---
 agent: cloud_agent
-last_check: 2026-11-30T22:59:12.754031+00:00
+last_check: 2026-11-30T23:14:16.549275+00:00
 pm2_status: online
 pm2_restarts: 0
-disk_free_mb: 5018
+disk_free_mb: 5017
 odoo_status: healthy
 overall: healthy
 ---
 
-# Cloud Agent Health — 2026-11-30T22:59:12.754031+00:00
+# Cloud Agent Health — 2026-11-30T23:14:16.549275+00:00
 
 | Check | Status |
 |---|---|
 | PM2 cloud-agent | ✅ online (restarts: 0) |
-| Disk free | ✅ 5018 MB free of 18770 MB |
+| Disk free | ✅ 5017 MB free of 18770 MB |
 | Odoo Community | ✅ healthy |
 
 *Updated every 5 min by health_monitor.py*
